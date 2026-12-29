@@ -1,0 +1,27 @@
+{
+  "showExamples": false,
+  "workshops": [
+    {
+      "title": "Ontdek AI Intro",
+      "titleEn": "Discover AI Intro",
+      "service": "Ontdek AI Intro",
+      "format": "Fysiek",
+      "formatLabel": "Fysiek in Paramaribo",
+      "formatLabelEn": "In person in Paramaribo",
+      "dateLabel": "za 23 januari 2027 (tentatief)",
+      "dateLabelEn": "Sat 23 January 2027 (tentative)",
+      "monthLabel": "Januari 2027",
+      "monthLabelEn": "January 2027",
+      "dateNumber": "23",
+      "dateMonth": "JAN",
+      "start": "2027-01-23T00:00:00-03:00",
+      "end": "2027-01-23T23:59:59-03:00",
+      "description": "Meer informatie volgt.",
+      "descriptionEn": "More information will follow.",
+      "approved": true,
+      "tentative": true
+    }
+  ],
+  "promoties": [],
+  "examples": []
+}

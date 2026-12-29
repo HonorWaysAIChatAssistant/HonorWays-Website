@@ -1,0 +1,19 @@
+
+const englishSite=document.documentElement.lang==='en';
+const menu=document.querySelector('.menu'),nav=document.getElementById('nav');
+function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label',englishSite?'Open menu':'Menu openen')}
+menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(o));menu.setAttribute('aria-label',o?(englishSite?'Close menu':'Menu sluiten'):(englishSite?'Open menu':'Menu openen'))});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+const form=document.getElementById('interest-form');
+if(form){const serviceSelect=document.getElementById('service'),orgRow=document.getElementById('org-row'),result=document.getElementById('form-result');
+function updateOrg(){orgRow.hidden=!['Corporate workshops','AI-advies','Project Management','ICT & Business Advisory'].includes(serviceSelect.value);result.hidden=true}
+const qp=new URLSearchParams(window.location.search);const d=qp.get('dienst'),t=qp.get('taal');
+if([...serviceSelect.options].some(o=>o.value===d))serviceSelect.value=d;
+const l=document.getElementById('language');if([...l.options].some(o=>o.value===t))l.value=t;const f=document.getElementById('format'),v=qp.get('vorm');if([...f.options].some(o=>o.value===v))f.value=v;updateOrg();const sd=qp.get('datum'),sr=document.getElementById('session-row'),si=document.getElementById('session');if(sd&&/^\d{4}-\d{2}-\d{2}$/.test(sd)&&!Number.isNaN(Date.parse(sd))){si.value=new Intl.DateTimeFormat('nl-NL',{dateStyle:'long',timeZone:'UTC'}).format(new Date(sd))+(qp.get('voorbeeld')==='1'?' (voorbeeld, niet bevestigd)':'');sr.hidden=false;}function clearSession(){sr.hidden=true;si.value=''};serviceSelect.addEventListener('change',clearSession);f.addEventListener('change',clearSession);
+serviceSelect.addEventListener('change',updateOrg);form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;result.hidden=false;result.textContent='Test geslaagd: uw interesse in '+serviceSelect.value+' is correct geselecteerd. Er is niets verstuurd of opgeslagen.';result.scrollIntoView({block:'nearest',behavior:'smooth'})});form.addEventListener('input',()=>{result.hidden=true});form.querySelector('button[type=submit]').disabled=false;}
+const vb=document.getElementById('play-video');if(vb){const vf=document.getElementById('video-frame'),vc=document.getElementById('video-cover'),v=document.getElementById('workshop-video');vb.addEventListener('click',()=>{vf.hidden=false;vc.hidden=true;if(!v.src)v.src='/assets/workshop-video-concept.mp4';v.play().catch(()=>{});vb.textContent=englishSite?'Video opened':'Video geopend';vb.disabled=true;v.focus()});}
+
+const demoForm=document.getElementById('demo-form');
+if(demoForm){const result=document.getElementById('demo-result');
+function validateDemo(){for(const id of ['demo-name','demo-role','demo-org','demo-purpose']){const f=document.getElementById(id);f.setCustomValidity(f.value.trim().length<(id==='demo-purpose'?15:2)?'Vul dit veld volledig in.':'')}const phone=document.getElementById('demo-phone');phone.setCustomValidity(phone.value.replace(/[^0-9]/g,'').length<7?'Vul een geldig telefoonnummer in.':'')}
+demoForm.addEventListener('input',()=>{result.hidden=true;validateDemo()});
+demoForm.addEventListener('submit',e=>{e.preventDefault();validateDemo();if(!demoForm.reportValidity())return;result.hidden=false;result.textContent='Test geslaagd: alle benodigde gegevens voor beoordeling zijn ingevuld. Er is niets verzonden en er is geen demonstratie geboekt.';result.scrollIntoView({block:'nearest',behavior:'smooth'})});demoForm.querySelector('button[type=submit]').disabled=false;}

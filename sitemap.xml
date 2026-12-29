@@ -1,16 +1,45 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://honorways.com/</loc>
-  </url>
-
-  <url>
-    <loc>https://honorways.com/marc-partowihono/</loc>
-  </url>
-
   <url>
     <loc>https://honorways.com/contact/</loc>
   </url>
-
+  <url>
+    <loc>https://honorways.com/demo/</loc>
+  </url>
+  <url>
+    <loc>https://honorways.com/diensten/</loc>
+  </url>
+  <url>
+    <loc>https://honorways.com/en/academy/</loc>
+  </url>
+  <url>
+    <loc>https://honorways.com/en/contact/</loc>
+  </url>
+  <url>
+    <loc>https://honorways.com/en/demo/</loc>
+  </url>
+  <url>
+    <loc>https://honorways.com/en/</loc>
+  </url>
+  <url>
+    <loc>https://honorways.com/en/services/</loc>
+  </url>
+  <url>
+    <loc>https://honorways.com/en/testimonials/</loc>
+  </url>
+  <url>
+    <loc>https://honorways.com/ervaringen/</loc>
+  </url>
+  <url>
+    <loc>https://honorways.com/</loc>
+  </url>
+  <url>
+    <loc>https://honorways.com/marc-partowihono/</loc>
+  </url>
+  <url>
+    <loc>https://honorways.com/nl/marc-partowihono/</loc>
+  </url>
+  <url>
+    <loc>https://honorways.com/ontdek-ai/</loc>
+  </url>
 </urlset>
