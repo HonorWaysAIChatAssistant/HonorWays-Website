@@ -1,0 +1,21 @@
+{
+  "timezone": "America/Paramaribo",
+  "announcements": [
+    {
+      "start": "2026-12-29T00:00:00-03:00",
+      "end": "2027-01-01T00:00:00-03:00",
+      "year": "2026 → 2027",
+      "nl": {
+        "kicker": "HonorWays · Jaarwisseling",
+        "title": "Dank voor uw vertrouwen in HonorWays Consulting in 2026.",
+        "message": "Aan onze klanten, toekomstige klanten en partners: wij wensen u allen een vredige en gezegende jaarwisseling!"
+      },
+      "en": {
+        "kicker": "HonorWays · Season’s greetings",
+        "title": "Thank you for your trust in HonorWays Consulting in 2026.",
+        "message": "To our clients, future clients and partners: we wish you all a peaceful and blessed New Year’s Eve!"
+      },
+      "phase": "year-end"
+    }
+  ]
+}

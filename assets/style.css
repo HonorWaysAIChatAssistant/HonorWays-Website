@@ -40,3 +40,5 @@
 @media(max-width:440px){.header .container{gap:6px}.header .brand-text small{display:none}.header .brand-text{font-size:.85rem}.header .logo{width:39px;height:39px}.language-switch{font-size:.75rem;gap:1px}.language-switch a{padding:4px}.header .menu{width:36px;height:38px}.google-form-panel{padding:6px}.google-form-embed{min-height:2200px}}
 
 .google-form-panel .google-form-fallback{margin:5px 0 12px}.google-form-embed{background:#f3f5f6}
+
+.project-scope{margin:0 0 18px;color:#3f5969;font-size:.94rem;line-height:1.5;border-left:3px solid #c69b4a;padding-left:12px}.service-benefits li strong{color:#16364f;font-weight:750}
